@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motion Flow | Warsztaty Hip-Hop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="#" class="logo">
+                    <img src="MF.png" alt="Motion Flow Logo">
+                </a>
+                <nav class="nav">
+                    <ul class="nav__list">
+
+                        <li><a href="#warsztaty">Najbliższe warsztaty</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                        <li><a href="#formularz">Formularz</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </nav>
+                <div class="header__contact">
+                    <span class="header__phone">telefon: +48 123 456 789</span>
+                    <span class="header__email">email: kontakt@motionflow.pl</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="o-nas" class="section hero">
+            <div class="container">
+                <div class="hero__grid">
+                    <div class="hero__image-wrapper">
+                        <img src="onas.jpg" alt="Motion Flow Hip-Hop" class="hero__image">
+                    </div>
+                    <div class="hero__content">
+                        <h1 class="hero__title">Poczuj <span>Hip-Hop</span> Znajdź <span>Flow</span></h1>
+                        <p class="hero__text">
+                            <!--Motion Flow to miejsce, gdzie kultura Hip-Hop spotyka się z pasją i profesjonalizmem. -->Nasze
+                            <b style="color: #C51DBA;">warsztaty</b> to nie
+                            tylko nauka techniki i groove'u, to przede wszystkim odkrywanie własnej tożsamości w tańcu.
+                            Dołącz do najlepszych i poczuj prawdziwe Hip-Hopowe flow.
+                        </p>
+                        <a href="#formularz" class="btn btn--primary">Zapisz się</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="warsztaty" class="section workshops">
+            <div class="container">
+                <h2 class="section__title">Najbliższe warsztaty Hip-Hop</h2>
+                <p class="workshops__date">Data: 15-17 Maja 2026 | Miejsce: <strong>Hala 100-lecia Cracovii,
+                        Kraków</strong></p>
+                <div class="instructors__grid">
+                    <div class="instructor">
+                        <div class="instructor__image-wrapper">
+                            <img src="niako.jpg" alt="Niako" class="instructor__image">
+                        </div>
+                        <h3 class="instructor__name">Niako</h3>
+                    </div>
+                    <div class="instructor">
+                        <div class="instructor__image-wrapper">
+                            <img src="waydi.jpg" alt="Waydi" class="instructor__image">
+                        </div>
+                        <h3 class="instructor__name">Waydi</h3>
+                    </div>
+                    <div class="instructor">
+                        <div class="instructor__image-wrapper">
+                            <img src="majid.jpg" alt="Majid Kessab" class="instructor__image">
+                        </div>
+                        <h3 class="instructor__name">Majid Kessab</h3>
+                    </div>
+                </div>
+                <div class="section__cta">
+                    <a href="#formularz" class="btn btn--primary">Zapisz się</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="section gallery">
+            <div class="container">
+                <h2 class="section__title">Galeria</h2>
+                <div class="carousel" id="gallery-carousel">
+                    <div class="carousel__track-container">
+                        <ul class="carousel__track">
+                            <li class="carousel__slide current-slide">
+                                <img src="warsztaty_1.jpg" alt="Hip-Hop Workshop 1" class="carousel__image">
+                            </li>
+                            <li class="carousel__slide">
+                                <img src="Warsztaty_2.jpg" alt="Hip-Hop Workshop 2" class="carousel__image">
+                            </li>
+                            <li class="carousel__slide">
+                                <img src="warsztaty_3.jpg" alt="Hip-Hop Workshop 3" class="carousel__image">
+                            </li>
+                            <li class="carousel__slide">
+                                <img src="warsztaty_4.jpg" alt="Hip-Hop Workshop 4" class="carousel__image">
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="carousel__button carousel__button--left is-hidden">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+                        </svg>
+                    </button>
+                    <button class="carousel__button carousel__button--right">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z" />
+                        </svg>
+                    </button>
+                    <div class="carousel__nav">
+                        <button class="carousel__indicator current-slide"></button>
+                        <button class="carousel__indicator"></button>
+                        <button class="carousel__indicator"></button>
+                        <button class="carousel__indicator"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="formularz" class="section form-section">
+            <div class="container container--narrow">
+                <h2 class="section__title">Formularz zgłoszeniowy</h2>
+                <form id="signup-form" class="form" novalidate>
+                    <div class="form__group">
+                        <label for="name" class="form__label">Imię i nazwisko *</label>
+                        <input type="text" id="name" name="name" class="form__input" required>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="email" class="form__label">Adres e-mail *</label>
+                        <input type="email" id="email" name="email" class="form__input" required>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="phone" class="form__label">Numer telefonu *</label>
+                        <input type="tel" id="phone" name="phone" class="form__input" required inputmode="numeric"
+                            pattern="[0-9]*">
+                    </div>
+
+                    <!--<div class="form__group">
+                        <label for="location" class="form__label">Miasto *</label>
+                        <input type="text" id="location" name="location" class="form__input" required>
+                    </div>-->
+
+                    <div class="form__group">
+                        <label for="experience" class="form__label">Liczba lat doświadczenia *</label>
+                        <select id="experience" name="experience" class="form__select" required>
+                            <option value="" disabled selected>Wybierz...</option>
+                            <option value="3-5">3–5 lat</option>
+                            <option value="5-8">5–8 lat</option>
+                            <option value="8+">8+ lat</option>
+                        </select>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="why" class="form__label">Dlaczego chcesz wziąć udział w Motion Flow?
+                        </label>
+                        <textarea id="why" name="why" class="form__textarea"></textarea>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="how" class="form__label">Skąd wiesz o Motion Flow? </label>
+                        <textarea id="how" name="how" class="form__textarea"></textarea>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="month" class="form__label">W którym miesiącu chcesz wziąć udział?</label>
+                        <select id="month" name="month" class="form__select" required>
+                            <option value="maj">Maj 2026 - 140 zł</option>
+                            <option value="czerwiec">Czerwiec 2026 - 140 zł</option>
+                            <option value="lipiec">Lipiec 2026 - 160 zł</option>
+                        </select>
+                    </div>
+
+                    <div class="form__group form__group--checkbox">
+                        <span class="form__label">Czy brałeś(-aś) już udział w Motion Flow? *</span>
+                        <div class="form__radio-group">
+                            <label><input type="radio" name="previous" value="tak" required> Tak</label>
+                            <label><input type="radio" name="previous" value="nie" required> Nie</label>
+                        </div>
+                    </div>
+
+                    <div class="form__consents">
+                        <label class="form__checkbox-label">
+                            <input type="checkbox" name="data_true" required>
+                            <span>Oświadczam, że podane informacje są prawdziwe.</span>
+                        </label>
+                        <label class="form__checkbox-label">
+                            <input type="checkbox" name="data_process" required>
+                            <span>Wyrażam zgodę na przetwarzanie danych osobowych w celu realizacji zgłoszenia.</span>
+                        </label>
+                        <label class="form__checkbox-label">
+                            <input type="checkbox" name="marketing">
+                            <span>Zgadzam się na otrzymywanie informacji o kolejnych edycjach Motion Flow.</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--large">Zapisz się</button>
+                    <p class="form__note">Na maila zostanie wysłany bilet do wydruku w pliku PDF.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="kontakt" class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__info">
+                    <h2 class="footer__title">Kontakt</h2>
+                    <ul class="footer__list">
+                        <li><strong>email:</strong> kontakt@motionflow.pl</li>
+                        <li><strong>telefon:</strong> +48 123 456 789</li>
+                        <li><strong>Godziny kontaktu:</strong> Pon - Pt, 9:00 - 17:00</li>
+                    </ul>
+                </div>
+                <div class="footer__social">
+                    <h3 class="footer__subtitle">Social Media</h3>
+                    <div class="footer__social-links">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+                            class="footer__social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="feather feather-instagram">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+                            class="footer__social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="feather feather-facebook">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"
+                            class="footer__social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="feather feather-youtube">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+                                </path>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                            </svg>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__address">
+                    <h3 class="footer__subtitle">Adres</h3>
+                    <p>www.motionflow.pl</p>
+                    <p>ul. Taneczna 51/12<br>31-000 Kraków</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Motion Flow. Wszystkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
